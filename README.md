@@ -1,4 +1,4 @@
-# poc-nestjs-redis-cache
+# nestjs-redis-cache
 
 > High-throughput HTTP response and distributed in-memory data caching architecture built on NestJS 11, `@nestjs/cache-manager`, Keyv, and Redis with AOF persistence.
 
@@ -8,7 +8,7 @@
 
 ## 📌 Architecture & Overview
 
-`nestjs-cache` is an architectural reference and proof-of-concept demonstrating distributed caching strategies in NestJS 11. It explores both declarative HTTP response caching via global interceptors and programmatic application-level caching via the unified `CACHE_MANAGER` interface powered by Redis.
+`nestjs-redis-cache` is an architectural reference and proof-of-concept demonstrating distributed caching strategies in NestJS 11. It explores both declarative HTTP response caching via global interceptors and programmatic application-level caching via the unified `CACHE_MANAGER` interface powered by Redis.
 
 The service decouples application runtime state from process memory by integrating Keyv (`@keyv/redis`) as an external storage adapter. This enables horizontal scaling across multiple container instances without losing cache coherence.
 
